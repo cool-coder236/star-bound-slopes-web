@@ -1,0 +1,19 @@
+{
+	"packs": [
+		{
+			"about": "Make your resort magical after dark: glowing runs, torch parades, stargazing and the northern lights.",
+			"format": 1,
+			"id": "night",
+			"needs": [
+				"buildings",
+				"glow",
+				"parade",
+				"aurora"
+			],
+			"sha256": "5920f1a605655401c6d627651f3f4712677c899452ad9802928157fe1582c049",
+			"size": 5306,
+			"title": "Night Pack",
+			"version": 1
+		}
+	]
+}
