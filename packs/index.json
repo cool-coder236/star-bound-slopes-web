@@ -14,6 +14,25 @@
 			"size": 5306,
 			"title": "Night Pack",
 			"version": 1
+		},
+		{
+			"about": "Make your resort Swiss! A mountain train, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
+			"format": 1,
+			"id": "swiss",
+			"needs": [
+				"buildings",
+				"turn",
+				"train",
+				"cows",
+				"alphorn",
+				"dogs",
+				"look",
+				"matterhorn"
+			],
+			"sha256": "199d0886cfc379c8ecc159c03bd22dc73de862b2b03869c3a1a4cd107fb4ba31",
+			"size": 17999,
+			"title": "Swiss Pack",
+			"version": 1
 		}
 	]
 }

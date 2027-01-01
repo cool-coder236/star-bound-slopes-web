@@ -1,0 +1,310 @@
+{
+	"format": 1,
+	"id": "swiss",
+	"title": "Swiss Pack",
+	"about": "Make your resort Swiss! A mountain train, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
+	"version": 1,
+	"needs": ["buildings", "turn", "train", "cows", "alphorn", "dogs", "look", "matterhorn"],
+	"tools": {
+		"train": {"name": "Mountain Train", "hint": "Two little trains that climb the mountain on tracks."},
+		"cows": {"name": "Cow Parade", "cost": 500, "pays": 18, "hint": "Click a ski run, and cows with flowers and bells walk down it. Fans pay to watch"},
+		"alphorn": {"name": "Alphorn Show", "cost": 300, "pays": 14, "hint": "Click a free spot in the village. People pay to hear the very long horns"}
+	},
+	"dogs": 4,
+	"look": {
+		"name": "Swiss look",
+		"wall": "a5622f",
+		"blend": 0.72,
+		"lift": "d52b1e",
+		"bus": "ffcc00",
+		"jackets": ["d52b1e", "ffffff", "e8473a", "b81f16"],
+		"flag": "swiss_flagpole",
+		"badge": "swiss_badge",
+		"flowers": "swiss_flowerbox"
+	},
+	"models": {
+		"swiss_badge": {
+			"solid": [0, 0],
+			"parts": [
+				{"shape": "box", "size": [0.5, 0.5, 0.05], "at": [0, -0.25, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.34, 0.10200000000000001, 0.03], "at": [0, -0.051, 0.02], "color": "ffffff"},
+				{"shape": "box", "size": [0.10200000000000001, 0.34, 0.03], "at": [0, -0.17, 0.02], "color": "ffffff"}
+			]
+		},
+		"swiss_flagpole": {
+			"solid": [0, 0],
+			"parts": [
+				{"shape": "cylinder", "radius": 0.03, "height": 1.15, "at": [0, 0, 0], "color": "e9edf5"},
+				{"shape": "ball", "radius": 0.06, "at": [0, 1.18, 0], "color": "ffc933"},
+				{"shape": "box", "size": [0.56, 0.56, 0.04], "at": [0.31, 0.55, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.36, 0.108, 0.07], "at": [0.31, 0.776, 0], "color": "ffffff"},
+				{"shape": "box", "size": [0.108, 0.36, 0.07], "at": [0.31, 0.65, 0], "color": "ffffff"}
+			]
+		},
+		"swiss_flowerbox": {
+			"solid": [0, 0],
+			"parts": [
+				{"shape": "box", "size": [0.86, 0.18, 0.2], "at": [0, 0, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.8, 0.1, 0.18], "at": [0, 0.14, 0], "color": "4fa64a"},
+				{"shape": "ball", "radius": 0.075, "at": [-0.34, 0.28, -0.02], "color": "d52b1e"},
+				{"shape": "ball", "radius": 0.075, "at": [-0.204, 0.28, 0.04], "color": "ffffff"},
+				{"shape": "ball", "radius": 0.075, "at": [-0.068, 0.28, -0.02], "color": "ff7a9a"},
+				{"shape": "ball", "radius": 0.075, "at": [0.068, 0.28, 0.04], "color": "d52b1e"},
+				{"shape": "ball", "radius": 0.075, "at": [0.204, 0.28, -0.02], "color": "ffffff"},
+				{"shape": "ball", "radius": 0.075, "at": [0.34, 0.28, 0.04], "color": "ff7a9a"}
+			]
+		},
+		"swiss_big_flag": {
+			"solid": [0.2, 0.2],
+			"parts": [
+				{"shape": "cylinder", "radius": 0.2, "height": 0.12, "at": [0, 0, 0], "color": "a9aebd"},
+				{"shape": "cylinder", "radius": 0.045, "height": 2.5, "at": [0, 0, 0], "color": "e9edf5"},
+				{"shape": "ball", "radius": 0.09, "at": [0, 2.55, 0], "color": "ffc933"},
+				{"shape": "box", "size": [0.95, 0.95, 0.05], "at": [0.5, 1.45, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.6, 0.18, 0.09], "at": [0.5, 1.835, 0], "color": "ffffff"},
+				{"shape": "box", "size": [0.18, 0.6, 0.09], "at": [0.5, 1.625, 0], "color": "ffffff"}
+			]
+		},
+		"swiss_garden": {
+			"solid": [0.44, 0.28],
+			"parts": [
+				{"shape": "box", "size": [0.86, 0.3, 0.5], "at": [0, 0, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.78, 0.08, 0.42], "at": [0, 0.27, 0], "color": "5a3820"},
+				{"shape": "ball", "radius": 0.2, "at": [-0.22, 0.4, 0], "color": "4fa64a"},
+				{"shape": "ball", "radius": 0.22, "at": [0.03, 0.42, 0], "color": "4fa64a"},
+				{"shape": "ball", "radius": 0.2, "at": [0.25, 0.4, 0], "color": "4fa64a"},
+				{"shape": "ball", "radius": 0.08, "at": [-0.3, 0.56, 0.08], "color": "d52b1e"},
+				{"shape": "ball", "radius": 0.08, "at": [-0.14, 0.6, -0.08], "color": "ffffff"},
+				{"shape": "ball", "radius": 0.08, "at": [0, 0.64, 0.08], "color": "ff7a9a"},
+				{"shape": "ball", "radius": 0.08, "at": [0.14, 0.6, -0.06], "color": "ffc933"},
+				{"shape": "ball", "radius": 0.08, "at": [0.3, 0.56, 0.08], "color": "d52b1e"},
+				{"shape": "ball", "radius": 0.08, "at": [-0.2, 0.46, 0.2], "color": "ffffff"},
+				{"shape": "ball", "radius": 0.08, "at": [0.05, 0.48, 0.22], "color": "ff7a9a"},
+				{"shape": "ball", "radius": 0.08, "at": [0.28, 0.46, 0.2], "color": "ffc933"}
+			]
+		},
+		"swiss_cowbell": {
+			"solid": [0.5, 0.14],
+			"parts": [
+				{"shape": "box", "size": [0.1, 1.5, 0.1], "at": [-0.42, 0, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.1, 1.5, 0.1], "at": [0.42, 0, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [1.0, 0.12, 0.14], "at": [0, 1.45, 0], "color": "b5763f"},
+				{"shape": "box", "size": [0.16, 0.3, 0.08], "at": [0, 1.18, 0], "color": "d52b1e"},
+				{"shape": "cylinder", "radius": 0.3, "height": 0.62, "at": [0, 0.56, 0], "color": "ffc933", "top": 0.17},
+				{"shape": "cylinder", "radius": 0.33, "height": 0.08, "at": [0, 0.52, 0], "color": "d9a020"},
+				{"shape": "ball", "radius": 0.09, "at": [0, 0.5, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.3, 0.3, 0.03], "at": [0, 0.72, 0.25], "color": "d52b1e", "turn": [-12, 0, 0]}
+			]
+		},
+		"swiss_wood_cow": {
+			"solid": [0.25, 0.4],
+			"parts": [
+				{"shape": "box", "size": [0.36, 0.36, 0.72], "at": [0, 0.34, 0], "color": "fff3dc"},
+				{"shape": "box", "size": [0.3, 0.3, 0.3], "at": [0, 0.56, 0.42], "color": "fff3dc"},
+				{"shape": "box", "size": [0.22, 0.15, 0.1], "at": [0, 0.56, 0.58], "color": "ffb9b0"},
+				{"shape": "box", "size": [0.38, 0.08, 0.08], "at": [0, 0.78, 0.38], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.38, 0.16, 0.24], "at": [0, 0.5, -0.1], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.34, 0.38, 0.1], "at": [0, 0.34, -0.3], "color": "7d4a2b"},
+				{"shape": "cylinder", "radius": 0.08, "height": 0.13, "at": [0, 0.38, 0.5], "color": "ffc933", "top": 0.05},
+				{"shape": "ball", "radius": 0.03, "at": [-0.08399999999999999, 0.76, 0.58], "color": "2b2d42"},
+				{"shape": "beam", "from": [-0.12, 0.84, 0.4], "to": [-0.22799999999999998, 0.98, 0.4], "thick": 0.05, "color": "b5763f"},
+				{"shape": "box", "size": [0.1, 0.36, 0.1], "at": [-0.12, 0, -0.26], "color": "b5763f"},
+				{"shape": "box", "size": [0.1, 0.36, 0.1], "at": [-0.12, 0, 0.26], "color": "b5763f"},
+				{"shape": "ball", "radius": 0.03, "at": [0.08399999999999999, 0.76, 0.58], "color": "2b2d42"},
+				{"shape": "beam", "from": [0.12, 0.84, 0.4], "to": [0.22799999999999998, 0.98, 0.4], "thick": 0.05, "color": "b5763f"},
+				{"shape": "box", "size": [0.1, 0.36, 0.1], "at": [0.12, 0, -0.26], "color": "b5763f"},
+				{"shape": "box", "size": [0.1, 0.36, 0.1], "at": [0.12, 0, 0.26], "color": "b5763f"}
+			]
+		},
+		"swiss_clock": {
+			"solid": [0.95, 0.95],
+			"parts": [
+				{"shape": "box", "size": [1.7, 0.3, 1.7], "at": [0, 0, 0], "color": "a9aebd"},
+				{"shape": "box", "size": [1.4, 3.6, 1.4], "at": [0, 0.3, 0], "color": "fff3dc"},
+				{"shape": "box", "size": [1.56, 0.16, 1.56], "at": [0, 1.5, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [1.56, 0.16, 1.56], "at": [0, 2.5, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [1.6, 0.18, 1.6], "at": [0, 3.8, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.5, 0.95, 0.08], "at": [0, 0.3, 0.7], "color": "7d4a2b"},
+				{"shape": "ball", "radius": 0.05, "at": [0.15, 0.78, 0.76], "color": "ffc933"},
+				{"shape": "cylinder", "radius": 1.14, "height": 1.7, "at": [0, 3.95, 0], "color": "d52b1e", "top": 0.04},
+				{"shape": "ball", "radius": 0.13, "at": [0, 5.72, 0], "color": "ffc933"},
+				{"shape": "cylinder", "radius": 0.52, "height": 0.08, "at": [0.0, 3.13, 0.72], "color": "ffc933", "turn": [90, 0, 0]},
+				{"shape": "cylinder", "radius": 0.45, "height": 0.1, "at": [0.0, 3.12, 0.73], "color": "ffffff", "turn": [90, 0, 0], "glow": 0.5},
+				{"shape": "beam", "from": [0, 3.17, 0.79], "to": [0, 3.52, 0.79], "thick": 0.05, "color": "2b2d42"},
+				{"shape": "beam", "from": [0, 3.17, 0.79], "to": [0.2, 3.28, 0.79], "thick": 0.07, "color": "2b2d42"},
+				{"shape": "box", "size": [0.24, 0.45, 0.06], "at": [-0.35, 1.85, 0.7], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "box", "size": [0.24, 0.45, 0.06], "at": [0.35, 1.85, 0.7], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "cylinder", "radius": 0.52, "height": 0.08, "at": [0.72, 3.13, 0.0], "color": "ffc933", "turn": [0, 0, 90]},
+				{"shape": "cylinder", "radius": 0.45, "height": 0.1, "at": [0.73, 3.12, 0.0], "color": "ffffff", "turn": [0, 0, 90], "glow": 0.5},
+				{"shape": "beam", "from": [0.79, 3.17, 0], "to": [0.79, 3.52, 0], "thick": 0.05, "color": "2b2d42"},
+				{"shape": "beam", "from": [0.79, 3.17, 0], "to": [0.79, 3.28, -0.2], "thick": 0.07, "color": "2b2d42"},
+				{"shape": "box", "size": [0.06, 0.45, 0.24], "at": [0.7, 1.85, -0.35], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "box", "size": [0.06, 0.45, 0.24], "at": [0.7, 1.85, 0.35], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "cylinder", "radius": 0.52, "height": 0.08, "at": [0.0, 3.13, -0.72], "color": "ffc933", "turn": [90, 0, 0]},
+				{"shape": "cylinder", "radius": 0.45, "height": 0.1, "at": [0.0, 3.12, -0.73], "color": "ffffff", "turn": [90, 0, 0], "glow": 0.5},
+				{"shape": "beam", "from": [0, 3.17, -0.79], "to": [0, 3.52, -0.79], "thick": 0.05, "color": "2b2d42"},
+				{"shape": "beam", "from": [0, 3.17, -0.79], "to": [-0.2, 3.28, -0.79], "thick": 0.07, "color": "2b2d42"},
+				{"shape": "box", "size": [0.24, 0.45, 0.06], "at": [-0.35, 1.85, -0.7], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "box", "size": [0.24, 0.45, 0.06], "at": [0.35, 1.85, -0.7], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "cylinder", "radius": 0.52, "height": 0.08, "at": [-0.72, 3.13, 0.0], "color": "ffc933", "turn": [0, 0, 90]},
+				{"shape": "cylinder", "radius": 0.45, "height": 0.1, "at": [-0.73, 3.12, 0.0], "color": "ffffff", "turn": [0, 0, 90], "glow": 0.5},
+				{"shape": "beam", "from": [-0.79, 3.17, 0], "to": [-0.79, 3.52, 0], "thick": 0.05, "color": "2b2d42"},
+				{"shape": "beam", "from": [-0.79, 3.17, 0], "to": [-0.79, 3.28, 0.2], "thick": 0.07, "color": "2b2d42"},
+				{"shape": "box", "size": [0.06, 0.45, 0.24], "at": [-0.7, 1.85, -0.35], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "box", "size": [0.06, 0.45, 0.24], "at": [-0.7, 1.85, 0.35], "color": "9fd8f5", "glow": 0.6},
+				{"shape": "box", "size": [0.14, 3.6, 0.14], "at": [-0.72, 0.3, -0.72], "color": "b5763f"},
+				{"shape": "box", "size": [0.14, 3.6, 0.14], "at": [-0.72, 0.3, 0.72], "color": "b5763f"},
+				{"shape": "box", "size": [0.14, 3.6, 0.14], "at": [0.72, 0.3, -0.72], "color": "b5763f"},
+				{"shape": "box", "size": [0.14, 3.6, 0.14], "at": [0.72, 0.3, 0.72], "color": "b5763f"}
+			]
+		},
+		"swiss_fondue": {
+			"solid": [0.44, 0.44],
+			"parts": [
+				{"shape": "cylinder", "radius": 0.44, "height": 0.07, "at": [0, 0.56, 0], "color": "b5763f"},
+				{"shape": "cylinder", "radius": 0.07, "height": 0.56, "at": [0, 0, 0], "color": "7d4a2b"},
+				{"shape": "cylinder", "radius": 0.1, "height": 0.05, "at": [0, 0.63, 0], "color": "33415c"},
+				{"shape": "cylinder", "radius": 0.14, "height": 0.14, "at": [0, 0.68, 0], "color": "d52b1e", "top": 0.19},
+				{"shape": "cylinder", "radius": 0.165, "height": 0.03, "at": [0, 0.8, 0], "color": "ffd24a"},
+				{"shape": "box", "size": [0.13, 0.08, 0.1], "at": [0.3, 0.63, 0.12], "color": "e0a45a"},
+				{"shape": "beam", "from": [0.3, 0.72, 0.12], "to": [0.105, 0.84, 0.041999999999999996], "thick": 0.025, "color": "e9edf5"},
+				{"shape": "box", "size": [0.13, 0.08, 0.1], "at": [-0.3, 0.63, -0.1], "color": "e0a45a"},
+				{"shape": "beam", "from": [-0.3, 0.72, -0.1], "to": [-0.105, 0.84, -0.034999999999999996], "thick": 0.025, "color": "e9edf5"},
+				{"shape": "box", "size": [0.13, 0.08, 0.1], "at": [0.05, 0.63, -0.3], "color": "e0a45a"},
+				{"shape": "beam", "from": [0.05, 0.72, -0.3], "to": [0.017499999999999998, 0.84, -0.105], "thick": 0.025, "color": "e9edf5"}
+			]
+		},
+		"swiss_choc_counter": {
+			"solid": [2.4, 0.5],
+			"parts": [
+				{"shape": "box", "size": [2.4, 0.8, 0.5], "at": [0, 0, 0], "color": "7d4a2b"},
+				{"shape": "box", "size": [2.5, 0.1, 0.6], "at": [0, 0.8, 0], "color": "fff3dc"},
+				{"shape": "cylinder", "radius": 0.3, "height": 0.1, "at": [0, 0.9, 0], "color": "e9edf5"},
+				{"shape": "cylinder", "radius": 0.22, "height": 0.09, "at": [0, 1.0, 0], "color": "5a3018"},
+				{"shape": "cylinder", "radius": 0.06, "height": 0.42, "at": [0, 0.98, 0], "color": "6b3a1e"},
+				{"shape": "cylinder", "radius": 0.14, "height": 0.07, "at": [0, 1.28, 0], "color": "5a3018"},
+				{"shape": "ball", "radius": 0.09, "at": [0, 1.42, 0], "color": "6b3a1e"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [-1.05, 0.9, 0.05], "color": "5a3018"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [-0.8, 0.9, 0.05], "color": "fff3dc"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [-0.55, 0.9, 0.05], "color": "8a5230"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [0.55, 0.9, 0.05], "color": "5a3018"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [0.8, 0.9, 0.05], "color": "fff3dc"},
+				{"shape": "box", "size": [0.2, 0.07, 0.28], "at": [1.05, 0.9, 0.05], "color": "8a5230"}
+			]
+		},
+		"swiss_choc_shelf": {
+			"solid": [0.95, 0.4],
+			"parts": [
+				{"shape": "box", "size": [0.95, 1.5, 0.1], "at": [0, 0, -0.15], "color": "7d4a2b"},
+				{"shape": "box", "size": [0.95, 0.06, 0.4], "at": [0, 0.25, 0], "color": "b5763f"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [-0.3, 0.31, 0], "color": "4f9fe0"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0, 0.31, 0], "color": "ffc933"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0.3, 0.31, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.95, 0.06, 0.4], "at": [0, 0.7, 0], "color": "b5763f"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [-0.3, 0.76, 0], "color": "ffc933"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0, 0.76, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0.3, 0.76, 0], "color": "5a3018"},
+				{"shape": "box", "size": [0.95, 0.06, 0.4], "at": [0, 1.15, 0], "color": "b5763f"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [-0.3, 1.21, 0], "color": "ffc933"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0, 1.21, 0], "color": "d52b1e"},
+				{"shape": "box", "size": [0.2, 0.24, 0.1], "at": [0.3, 1.21, 0], "color": "5a3018"}
+			]
+		}
+	},
+	"buildings": {
+		"swiss_chalet": {
+			"name": "Fondue Chalet",
+			"cost": 1600,
+			"size": [5, 4],
+			"door": 2,
+			"food": true,
+			"upkeep": 40,
+			"slope": 2.4,
+			"wall": "9c5a30",
+			"floor": "e0b57a",
+			"time": 8,
+			"price": 42,
+			"warm": 90,
+			"mood": 10,
+			"late": "Fondue before we go home!",
+			"thanks": "Mmm, so cheesy!",
+			"hint": "Melted cheese for hungry guests. It can go in the village, or up on the mountain like a grill.",
+			"spots": [[0.54, 1.95], [1.66, 1.95], [3.34, 1.95], [4.46, 1.95], [0.54, 3.1], [1.66, 3.1], [3.34, 3.1], [4.46, 3.1]],
+			"furniture": [["cafe_counter", 2.5, 0.55], ["swiss_fondue", 1.1, 1.95], ["swiss_fondue", 3.9, 1.95], ["swiss_fondue", 1.1, 3.1], ["swiss_fondue", 3.9, 3.1]],
+			"upgrades": [{"spots": [[1.9, 1.2], [3.1, 1.2]]}, {"spots": [[2.5, 1.2], [2.5, 2.4]]}]
+		},
+		"swiss_chocolate": {
+			"name": "Chocolate Shop",
+			"cost": 1000,
+			"size": [4, 3],
+			"door": 1,
+			"treat": true,
+			"upkeep": 20,
+			"wall": "8a4a2c",
+			"floor": "f6e3c5",
+			"time": 5,
+			"price": 24,
+			"mood": 8,
+			"late": "Chocolate for the way home!",
+			"thanks": "Swiss chocolate is the best!",
+			"hint": "Guests stop here for chocolate after skiing, and before they go home.",
+			"spots": [[1.2, 1.4], [2.0, 1.4], [2.8, 1.4], [1.9, 2.1]],
+			"furniture": [["swiss_choc_counter", 2.0, 0.55], ["swiss_choc_shelf", 0.3, 1.55, 90.0], ["plant", 0.45, 2.45]],
+			"upgrades": [{"spots": [[3.4, 1.6]]}, {"spots": [[2.8, 2.2]]}]
+		},
+		"swiss_tower": {
+			"name": "Clock Tower",
+			"cost": 1800,
+			"size": [2, 2],
+			"open": true,
+			"decor": 8,
+			"hint": "A tall Swiss clock tower. It puts everyone nearby in a good mood.",
+			"furniture": [["swiss_clock", 1, 1]]
+		},
+		"swiss_flag": {
+			"name": "Swiss Flag",
+			"cost": 80,
+			"size": [1, 1],
+			"open": true,
+			"decor": 1.2,
+			"hint": "A big Swiss flag. Decorations put guests in a good mood.",
+			"furniture": [["swiss_big_flag", 0.5, 0.5]]
+		},
+		"swiss_flowers": {
+			"name": "Flower Box",
+			"cost": 90,
+			"size": [1, 1],
+			"open": true,
+			"decor": 1.4,
+			"hint": "Red and white mountain flowers. Decorations put guests in a good mood.",
+			"furniture": [["swiss_garden", 0.5, 0.5]]
+		},
+		"swiss_bell": {
+			"name": "Giant Cowbell",
+			"cost": 160,
+			"size": [1, 1],
+			"open": true,
+			"decor": 2.4,
+			"hint": "The biggest cowbell in the Alps. Decorations put guests in a good mood.",
+			"furniture": [["swiss_cowbell", 0.5, 0.5]]
+		},
+		"swiss_cow": {
+			"name": "Wooden Cow",
+			"cost": 130,
+			"size": [1, 1],
+			"open": true,
+			"decor": 2.0,
+			"hint": "Carved out of one big log. Decorations put guests in a good mood.",
+			"furniture": [["swiss_wood_cow", 0.5, 0.5]]
+		}
+	},
+	"goals": [
+		{"id": "chalet", "text": "Build a Fondue Chalet", "prize": 600, "count": "buildings", "need": 1, "of": "swiss_chalet"},
+		{"id": "tower", "text": "Build a Clock Tower", "prize": 700, "count": "buildings", "need": 1, "of": "swiss_tower"},
+		{"id": "train", "text": "Build a Mountain Train", "prize": 2000, "count": "lifts", "need": 1, "of": "train"},
+		{"id": "cows", "text": "Hold a Cow Parade", "prize": 1000, "count": "tally", "need": 1, "of": "cows"},
+		{"id": "alphorn", "text": "Put on an Alphorn Show", "prize": 800, "count": "tally", "need": 1, "of": "alphorn"},
+		{"id": "dogs", "text": "Have rescue dogs cheer up 40 guests", "prize": 1200, "count": "tally", "need": 40, "of": "dog"},
+		{"id": "matterhorn", "text": "Start a resort on the Matterhorn", "prize": 3000, "count": "mountain", "need": 1, "of": "matterhorn"}
+	]
+}
