@@ -16,7 +16,7 @@
 			"version": 1
 		},
 		{
-			"about": "Make your resort Swiss! A mountain train, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
+			"about": "Make your resort Swiss! Trains, tunnels, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
 			"format": 1,
 			"id": "swiss",
 			"needs": [
@@ -29,10 +29,10 @@
 				"look",
 				"matterhorn"
 			],
-			"sha256": "199d0886cfc379c8ecc159c03bd22dc73de862b2b03869c3a1a4cd107fb4ba31",
-			"size": 17999,
+			"sha256": "a67aa3356069f580fbf0cf85b864d6b0387850949af3a3fada6b610d8900b321",
+			"size": 17987,
 			"title": "Swiss Pack",
-			"version": 1
+			"version": 2
 		}
 	]
 }

@@ -2,11 +2,11 @@
 	"format": 1,
 	"id": "swiss",
 	"title": "Swiss Pack",
-	"about": "Make your resort Swiss! A mountain train, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
-	"version": 1,
+	"about": "Make your resort Swiss! Trains, tunnels, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
+	"version": 2,
 	"needs": ["buildings", "turn", "train", "cows", "alphorn", "dogs", "look", "matterhorn"],
 	"tools": {
-		"train": {"name": "Mountain Train", "hint": "Two little trains that climb the mountain on tracks."},
+		"train": {"name": "Tunnel Train", "hint": "A train that goes right through the mountain."},
 		"cows": {"name": "Cow Parade", "cost": 500, "pays": 18, "hint": "Click a ski run, and cows with flowers and bells walk down it. Fans pay to watch"},
 		"alphorn": {"name": "Alphorn Show", "cost": 300, "pays": 14, "hint": "Click a free spot in the village. People pay to hear the very long horns"}
 	},
@@ -301,7 +301,7 @@
 	"goals": [
 		{"id": "chalet", "text": "Build a Fondue Chalet", "prize": 600, "count": "buildings", "need": 1, "of": "swiss_chalet"},
 		{"id": "tower", "text": "Build a Clock Tower", "prize": 700, "count": "buildings", "need": 1, "of": "swiss_tower"},
-		{"id": "train", "text": "Build a Mountain Train", "prize": 2000, "count": "lifts", "need": 1, "of": "train"},
+		{"id": "train", "text": "Build a Tunnel Train", "prize": 2000, "count": "lifts", "need": 1, "of": "train"},
 		{"id": "cows", "text": "Hold a Cow Parade", "prize": 1000, "count": "tally", "need": 1, "of": "cows"},
 		{"id": "alphorn", "text": "Put on an Alphorn Show", "prize": 800, "count": "tally", "need": 1, "of": "alphorn"},
 		{"id": "dogs", "text": "Have rescue dogs cheer up 40 guests", "prize": 1200, "count": "tally", "need": 40, "of": "dog"},
