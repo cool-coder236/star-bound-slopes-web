@@ -1,0 +1,2300 @@
+{
+ "format": 1,
+ "id": "summer",
+ "title": "Summer Pack",
+ "about": "Press a button to melt the snow! Ride bikes down your runs, and build an Alpine Slide, water slides, a lake, hiking trails and ice cream stands.",
+ "version": 1,
+ "needs": [
+  "buildings",
+  "turn",
+  "summer",
+  "slide",
+  "hike",
+  "water"
+ ],
+ "summer": true,
+ "tools": {
+  "slide": {
+   "name": "Alpine Slide",
+   "cost": 1500,
+   "per_metre": 25,
+   "pays": 14,
+   "hint": "Hold the mouse at the top of a lift, and draw all the way down to the village. It makes its own bridges over your runs"
+  },
+  "hike": {
+   "name": "Hiking Trail",
+   "cost": 200,
+   "per_metre": 6,
+   "pays": 8,
+   "hint": "Hold the mouse in the village, and draw a path up to a good view. Guests hike up to take photos"
+  }
+ },
+ "models": {
+  "summer_icecream_cart": {
+   "solid": [
+    2.4,
+    0.75
+   ],
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      2.3,
+      0.75,
+      0.7
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "ff9ec4"
+    },
+    {
+     "shape": "box",
+     "size": [
+      2.45,
+      0.09,
+      0.85
+     ],
+     "at": [
+      0,
+      0.75,
+      0
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "box",
+     "size": [
+      2.3,
+      0.12,
+      0.03
+     ],
+     "at": [
+      0,
+      0.35,
+      0.36
+     ],
+     "color": "ffffff"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.09,
+      2.0,
+      0.09
+     ],
+     "at": [
+      -1.1,
+      0,
+      -0.3
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.09,
+      2.0,
+      0.09
+     ],
+     "at": [
+      1.1,
+      0,
+      -0.3
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      -1.083,
+      1.95,
+      0.1
+     ],
+     "color": "ff6fa3",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      -0.65,
+      1.95,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      -0.217,
+      1.95,
+      0.1
+     ],
+     "color": "ff6fa3",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      0.217,
+      1.95,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      0.65,
+      1.95,
+      0.1
+     ],
+     "color": "ff6fa3",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.43333333333333335,
+      0.08,
+      1.15
+     ],
+     "at": [
+      1.083,
+      1.95,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.13,
+     "height": 0.12,
+     "at": [
+      -0.75,
+      0.84,
+      0
+     ],
+     "color": "c9d2da"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      -0.75,
+      0.97,
+      0
+     ],
+     "color": "ffe6a8"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.13,
+     "height": 0.12,
+     "at": [
+      -0.45,
+      0.84,
+      0
+     ],
+     "color": "c9d2da"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      -0.45,
+      0.97,
+      0
+     ],
+     "color": "ff9ec4"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.13,
+     "height": 0.12,
+     "at": [
+      -0.15000000000000002,
+      0.84,
+      0
+     ],
+     "color": "c9d2da"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      -0.15000000000000002,
+      0.97,
+      0
+     ],
+     "color": "8a5230"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.13,
+     "height": 0.12,
+     "at": [
+      0.1499999999999999,
+      0.84,
+      0
+     ],
+     "color": "c9d2da"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      0.1499999999999999,
+      0.97,
+      0
+     ],
+     "color": "b8f0c8"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.04,
+     "height": 0.9,
+     "at": [
+      0,
+      2.15,
+      -0.1
+     ],
+     "color": "e0a45a",
+     "top": 0.26
+    },
+    {
+     "shape": "ball",
+     "radius": 0.33,
+     "at": [
+      0,
+      3.2,
+      -0.1
+     ],
+     "color": "ffd9e8"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.27,
+     "at": [
+      0,
+      3.55,
+      -0.1
+     ],
+     "color": "8a5230"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.2,
+     "at": [
+      0,
+      3.85,
+      -0.1
+     ],
+     "color": "b8f0c8"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.07,
+     "at": [
+      0,
+      4.07,
+      -0.1
+     ],
+     "color": "e2574c"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.5,
+      0.62,
+      0.03
+     ],
+     "at": [
+      0.75,
+      0.08,
+      0.37
+     ],
+     "color": "4f9fe0"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.03,
+     "height": 0.16,
+     "at": [
+      0.75,
+      0.2,
+      0.4
+     ],
+     "color": "e0a45a",
+     "top": 0.07
+    },
+    {
+     "shape": "ball",
+     "radius": 0.09,
+     "at": [
+      0.75,
+      0.42,
+      0.4
+     ],
+     "color": "ff9ec4"
+    }
+   ]
+  },
+  "summer_lemonade_cart": {
+   "solid": [
+    2.2,
+    0.7
+   ],
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      2.1,
+      0.7,
+      0.65
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "ffe066"
+    },
+    {
+     "shape": "box",
+     "size": [
+      2.25,
+      0.09,
+      0.8
+     ],
+     "at": [
+      0,
+      0.7,
+      0
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.09,
+      1.9,
+      0.09
+     ],
+     "at": [
+      -1,
+      0,
+      -0.28
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.09,
+      1.9,
+      0.09
+     ],
+     "at": [
+      1,
+      0,
+      -0.28
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      -1.0,
+      1.85,
+      0.1
+     ],
+     "color": "6cc05f",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      -0.6,
+      1.85,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      -0.2,
+      1.85,
+      0.1
+     ],
+     "color": "6cc05f",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      0.2,
+      1.85,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      0.6,
+      1.85,
+      0.1
+     ],
+     "color": "6cc05f",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.39999999999999997,
+      0.08,
+      1.1
+     ],
+     "at": [
+      1.0,
+      1.85,
+      0.1
+     ],
+     "color": "fff3dc",
+     "turn": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.2,
+     "height": 0.42,
+     "at": [
+      -0.5,
+      0.79,
+      0
+     ],
+     "color": "fff1a8",
+     "top": 0.16
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.16,
+     "height": 0.05,
+     "at": [
+      -0.5,
+      1.2,
+      0
+     ],
+     "color": "d8f5ff"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      -0.3,
+      0.9,
+      0
+     ],
+     "to": [
+      -0.3,
+      1.1,
+      0
+     ],
+     "thick": 0.04,
+     "color": "d8f5ff"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.06,
+     "height": 0.16,
+     "at": [
+      0.0,
+      0.79,
+      0.05
+     ],
+     "color": "fff1a8",
+     "top": 0.075
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.05,
+      0.97,
+      0.05
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.06,
+     "height": 0.16,
+     "at": [
+      0.2,
+      0.79,
+      0.05
+     ],
+     "color": "fff1a8",
+     "top": 0.075
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.25,
+      0.97,
+      0.05
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.06,
+     "height": 0.16,
+     "at": [
+      0.4,
+      0.79,
+      0.05
+     ],
+     "color": "fff1a8",
+     "top": 0.075
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.45,
+      0.97,
+      0.05
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.06,
+     "height": 0.16,
+     "at": [
+      0.6000000000000001,
+      0.79,
+      0.05
+     ],
+     "color": "fff1a8",
+     "top": 0.075
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.6500000000000001,
+      0.97,
+      0.05
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.34,
+     "at": [
+      0,
+      2.5,
+      0
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      0.34,
+      2.5,
+      0
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      -0.35,
+      2.5,
+      0
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      0.1,
+      2.85,
+      0
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.3,
+      0.34,
+      0.03
+     ],
+     "at": [
+      0,
+      0.2,
+      0.34
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      -0.4,
+      0.37,
+      0.35
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      0,
+      0.37,
+      0.35
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.12,
+     "at": [
+      0.4,
+      0.37,
+      0.35
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.09,
+     "at": [
+      0.75,
+      0.84,
+      -0.08
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.09,
+     "at": [
+      0.75,
+      0.84,
+      0.1
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.09,
+     "at": [
+      0.75,
+      0.94,
+      0.01
+     ],
+     "color": "ffd84f"
+    }
+   ]
+  },
+  "summer_shade_table": {
+   "solid": [
+    0.42,
+    0.42
+   ],
+   "parts": [
+    {
+     "shape": "cylinder",
+     "radius": 0.05,
+     "height": 1.9,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.42,
+     "height": 0.07,
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.95,
+     "height": 0.32,
+     "at": [
+      0,
+      1.75,
+      0
+     ],
+     "color": "ff6b5e",
+     "top": 0.05
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.97,
+     "height": 0.05,
+     "at": [
+      0,
+      1.73,
+      0
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.06,
+     "at": [
+      0,
+      2.1,
+      0
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.16,
+     "height": 0.3,
+     "at": [
+      0.62,
+      0,
+      0
+     ],
+     "color": "4f9fe0"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.16,
+     "height": 0.3,
+     "at": [
+      -0.62,
+      0,
+      0
+     ],
+     "color": "4f9fe0"
+    }
+   ]
+  },
+  "summer_flowerbed": {
+   "solid": [
+    0.42,
+    0.42
+   ],
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      0.9,
+      0.22,
+      0.9
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.8,
+      0.05,
+      0.8
+     ],
+     "at": [
+      0,
+      0.2,
+      0
+     ],
+     "color": "5a3820"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.0,
+      0.22,
+      0.0
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.0,
+      0.48,
+      0.0
+     ],
+     "color": "ff6fa3"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.0,
+      0.57,
+      0.0
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.07,
+      0.22,
+      0.064
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.07,
+      0.53,
+      0.064
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.07,
+      0.62,
+      0.064
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.012,
+      0.22,
+      -0.133
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.012,
+      0.58,
+      -0.133
+     ],
+     "color": "b98cf0"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.012,
+      0.6699999999999999,
+      -0.133
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.1,
+      0.22,
+      0.13
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.1,
+      0.48,
+      0.13
+     ],
+     "color": "ff6b5e"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.1,
+      0.57,
+      0.13
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.186,
+      0.22,
+      -0.033
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.186,
+      0.53,
+      -0.033
+     ],
+     "color": "ffffff"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.186,
+      0.62,
+      -0.033
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.178,
+      0.22,
+      -0.113
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.178,
+      0.58,
+      -0.113
+     ],
+     "color": "ff6fa3"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.178,
+      0.6699999999999999,
+      -0.113
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.06,
+      0.22,
+      0.224
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.06,
+      0.48,
+      0.224
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.06,
+      0.57,
+      0.224
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.115,
+      0.22,
+      -0.222
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.115,
+      0.53,
+      -0.222
+     ],
+     "color": "b98cf0"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.115,
+      0.62,
+      -0.222
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.251,
+      0.22,
+      0.092
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.251,
+      0.58,
+      0.092
+     ],
+     "color": "ff6b5e"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.251,
+      0.6699999999999999,
+      0.092
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.262,
+      0.22,
+      0.108
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.262,
+      0.48,
+      0.108
+     ],
+     "color": "ffffff"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.262,
+      0.57,
+      0.108
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.127,
+      0.22,
+      -0.271
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.127,
+      0.53,
+      -0.271
+     ],
+     "color": "ff6fa3"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.127,
+      0.62,
+      -0.271
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      0.094,
+      0.22,
+      0.299
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      0.094,
+      0.58,
+      0.299
+     ],
+     "color": "ffd84f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      0.094,
+      0.6699999999999999,
+      0.299
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.02,
+     "height": 0.22,
+     "at": [
+      -0.283,
+      0.22,
+      -0.164
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.085,
+     "at": [
+      -0.283,
+      0.48,
+      -0.164
+     ],
+     "color": "b98cf0"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.035,
+     "at": [
+      -0.283,
+      0.57,
+      -0.164
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      -0.33,
+      0.3,
+      -0.33
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      -0.33,
+      0.3,
+      0.33
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      0.33,
+      0.3,
+      -0.33
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      0.33,
+      0.3,
+      0.33
+     ],
+     "color": "4fa64a"
+    }
+   ]
+  },
+  "summer_sunflower": {
+   "solid": [
+    0.24,
+    0.24
+   ],
+   "parts": [
+    {
+     "shape": "cylinder",
+     "radius": 0.05,
+     "height": 1.35,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      0,
+      0.5,
+      0
+     ],
+     "to": [
+      0.28,
+      0.68,
+      0.05
+     ],
+     "thick": 0.07,
+     "color": "4fa64a"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      0,
+      0.75,
+      0
+     ],
+     "to": [
+      -0.28,
+      0.92,
+      0.05
+     ],
+     "thick": 0.07,
+     "color": "4fa64a"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.18,
+     "height": 0.1,
+     "at": [
+      0,
+      1.36,
+      0.1
+     ],
+     "color": "6b3a1e",
+     "turn": [
+      75,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.25,
+      1.4,
+      0.1
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.217,
+      1.525,
+      0.07
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.125,
+      1.617,
+      0.048
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.0,
+      1.65,
+      0.04
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.125,
+      1.617,
+      0.048
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.217,
+      1.525,
+      0.07
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.25,
+      1.4,
+      0.1
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.217,
+      1.275,
+      0.13
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.125,
+      1.183,
+      0.152
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      -0.0,
+      1.15,
+      0.16
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.125,
+      1.183,
+      0.152
+     ],
+     "color": "ffb627"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.095,
+     "at": [
+      0.217,
+      1.275,
+      0.13
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.24,
+     "height": 0.16,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "c98a4b",
+     "top": 0.28
+    }
+   ]
+  },
+  "summer_picnic": {
+   "solid": [
+    0.75,
+    0.6
+   ],
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      1.5,
+      0.08,
+      0.6
+     ],
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.5,
+      0.07,
+      0.26
+     ],
+     "at": [
+      0,
+      0.28,
+      -0.55
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.5,
+      0.07,
+      0.26
+     ],
+     "at": [
+      0,
+      0.28,
+      0.55
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "to": [
+      -0.5,
+      0.5,
+      -0.1
+     ],
+     "thick": 0.08,
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      -0.5,
+      0,
+      0.6
+     ],
+     "to": [
+      -0.5,
+      0.5,
+      0.1
+     ],
+     "thick": 0.08,
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.08,
+      0.06,
+      1.2
+     ],
+     "at": [
+      -0.5,
+      0.23,
+      0
+     ],
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      0.5,
+      0,
+      -0.6
+     ],
+     "to": [
+      0.5,
+      0.5,
+      -0.1
+     ],
+     "thick": 0.08,
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "beam",
+     "from": [
+      0.5,
+      0,
+      0.6
+     ],
+     "to": [
+      0.5,
+      0.5,
+      0.1
+     ],
+     "thick": 0.08,
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.08,
+      0.06,
+      1.2
+     ],
+     "at": [
+      0.5,
+      0.23,
+      0
+     ],
+     "color": "7d4a2b"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.5,
+      0.012,
+      0.5
+     ],
+     "at": [
+      0,
+      0.578,
+      0
+     ],
+     "color": "ff6b5e"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.3,
+      0.18,
+      0.2
+     ],
+     "at": [
+      -0.35,
+      0.58,
+      0
+     ],
+     "color": "c98a4b"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.07,
+     "at": [
+      0.1,
+      0.65,
+      0.05
+     ],
+     "color": "e2574c"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.07,
+     "at": [
+      0.22,
+      0.65,
+      -0.07
+     ],
+     "color": "4fa64a"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.05,
+     "height": 0.12,
+     "at": [
+      0.5,
+      0.58,
+      0.1
+     ],
+     "color": "8be9fd"
+    }
+   ]
+  },
+  "summer_parasol": {
+   "solid": [
+    0.12,
+    0.12
+   ],
+   "parts": [
+    {
+     "shape": "cylinder",
+     "radius": 0.045,
+     "height": 1.75,
+     "at": [
+      0,
+      0,
+      -0.1
+     ],
+     "color": "fff3dc"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.06,
+     "at": [
+      0,
+      1.98,
+      -0.1
+     ],
+     "color": "ffc933"
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.85,
+     "height": 0.13,
+     "at": [
+      0,
+      1.55,
+      -0.1
+     ],
+     "color": "4f9fe0",
+     "top": 0.6
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.58,
+     "height": 0.13,
+     "at": [
+      0,
+      1.67,
+      -0.1
+     ],
+     "color": "fff3dc",
+     "top": 0.32999999999999996
+    },
+    {
+     "shape": "cylinder",
+     "radius": 0.30999999999999994,
+     "height": 0.13,
+     "at": [
+      0,
+      1.79,
+      -0.1
+     ],
+     "color": "4f9fe0",
+     "top": 0.03
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.34,
+      0.05,
+      0.8
+     ],
+     "at": [
+      0.24,
+      0.16,
+      0.05
+     ],
+     "color": "ff9f45"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.34,
+      0.05,
+      0.45
+     ],
+     "at": [
+      0.24,
+      0.24,
+      -0.42
+     ],
+     "color": "ff9f45",
+     "turn": [
+      -50,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.3,
+      0.12,
+      0.7
+     ],
+     "at": [
+      0.24,
+      0.04,
+      0.05
+     ],
+     "color": "b5763f"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.13,
+     "at": [
+      -0.25,
+      0.12,
+      0.25
+     ],
+     "color": "ff6b5e"
+    },
+    {
+     "shape": "ball",
+     "radius": 0.1,
+     "at": [
+      -0.25,
+      0.18,
+      0.27
+     ],
+     "color": "ffffff"
+    }
+   ]
+  }
+ },
+ "buildings": {
+  "summer_splash": {
+   "name": "Water Slides",
+   "cost": 4500,
+   "size": [
+    10,
+    7
+   ],
+   "door": 4,
+   "open": true,
+   "treat": true,
+   "summer": true,
+   "water": "slides",
+   "upkeep": 120,
+   "time": 17,
+   "price": 30,
+   "warm": 100,
+   "mood": 16,
+   "slope": 0.8,
+   "thanks": "SPLASH! That was awesome!",
+   "hint": "Two twisty slides and a pool. Hot guests love it.",
+   "spots": [
+    [
+     3.2,
+     6.4
+    ],
+    [
+     6.8,
+     6.4
+    ],
+    [
+     2.6,
+     6.4
+    ],
+    [
+     7.4,
+     6.4
+    ],
+    [
+     4.2,
+     6.4
+    ],
+    [
+     5.8,
+     6.4
+    ],
+    [
+     3.6,
+     6.4
+    ],
+    [
+     6.3,
+     6.4
+    ]
+   ],
+   "furniture": [
+    [
+     "water_slides",
+     5,
+     3.5
+    ]
+   ]
+  },
+  "summer_lake": {
+   "name": "Lake",
+   "cost": 2600,
+   "size": [
+    10,
+    8
+   ],
+   "door": 4,
+   "open": true,
+   "treat": true,
+   "summer": true,
+   "water": "boats",
+   "upkeep": 60,
+   "time": 20,
+   "price": 18,
+   "warm": 70,
+   "mood": 13,
+   "slope": 0.8,
+   "thanks": "I paddled past the ducks!",
+   "hint": "Guests paddle swan boats round the island. Say hi to the ducks!",
+   "spots": [
+    [
+     5,
+     6.6
+    ],
+    [
+     5,
+     6.3
+    ],
+    [
+     4.8,
+     6.6
+    ],
+    [
+     5.2,
+     6.6
+    ],
+    [
+     4.8,
+     6.3
+    ],
+    [
+     5.2,
+     6.3
+    ]
+   ],
+   "furniture": [
+    [
+     "lake",
+     5,
+     4
+    ]
+   ]
+  },
+  "summer_icecream": {
+   "name": "Ice Cream Stand",
+   "cost": 650,
+   "size": [
+    4,
+    3
+   ],
+   "door": 1,
+   "open": true,
+   "treat": true,
+   "food": true,
+   "summer": true,
+   "upkeep": 20,
+   "time": 5,
+   "price": 12,
+   "warm": 70,
+   "mood": 8,
+   "late": "One more ice cream before we go!",
+   "thanks": "Strawberry is the best!",
+   "hint": "Ice cream cools guests down, and fills them up too.",
+   "spots": [
+    [
+     0.7,
+     1.45
+    ],
+    [
+     1.4,
+     1.45
+    ],
+    [
+     2.1,
+     1.45
+    ],
+    [
+     1.0,
+     2.2
+    ],
+    [
+     1.8,
+     2.2
+    ]
+   ],
+   "furniture": [
+    [
+     "summer_icecream_cart",
+     1.4,
+     0.7
+    ],
+    [
+     "summer_shade_table",
+     3.1,
+     2.1
+    ]
+   ],
+   "upgrades": [
+    {
+     "spots": [
+      [
+       2.55,
+       2.55
+      ]
+     ]
+    },
+    {
+     "spots": [
+      [
+       3.2,
+       1.3
+      ],
+      [
+       0.4,
+       2.2
+      ]
+     ]
+    }
+   ]
+  },
+  "summer_lemonade": {
+   "name": "Lemonade Stand",
+   "cost": 350,
+   "size": [
+    3,
+    3
+   ],
+   "door": 1,
+   "open": true,
+   "summer": true,
+   "upkeep": 10,
+   "time": 4,
+   "price": 8,
+   "warm": 80,
+   "mood": 4,
+   "slope": 1.6,
+   "thanks": "So cold and so sour!",
+   "hint": "The quickest way to cool down. It fits on the mountain's flat spots too.",
+   "spots": [
+    [
+     0.8,
+     1.45
+    ],
+    [
+     1.5,
+     1.45
+    ],
+    [
+     2.2,
+     1.45
+    ],
+    [
+     1.1,
+     2.2
+    ],
+    [
+     1.9,
+     2.2
+    ]
+   ],
+   "furniture": [
+    [
+     "summer_lemonade_cart",
+     1.5,
+     0.7
+    ]
+   ],
+   "upgrades": [
+    {
+     "spots": [
+      [
+       0.4,
+       2.2
+      ]
+     ]
+    },
+    {
+     "spots": [
+      [
+       2.6,
+       2.2
+      ]
+     ]
+    }
+   ]
+  },
+  "summer_flowers": {
+   "name": "Flower Bed",
+   "cost": 80,
+   "size": [
+    1,
+    1
+   ],
+   "open": true,
+   "summer": true,
+   "decor": 1.4,
+   "hint": "Decorations put guests in a good mood. This one comes out in summer.",
+   "furniture": [
+    [
+     "summer_flowerbed",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "summer_sunflower": {
+   "name": "Sunflower",
+   "cost": 50,
+   "size": [
+    1,
+    1
+   ],
+   "open": true,
+   "summer": true,
+   "decor": 1,
+   "hint": "Decorations put guests in a good mood. This one comes out in summer.",
+   "furniture": [
+    [
+     "summer_sunflower",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "summer_picnic": {
+   "name": "Picnic Table",
+   "cost": 120,
+   "size": [
+    2,
+    2
+   ],
+   "open": true,
+   "summer": true,
+   "decor": 2,
+   "hint": "Decorations put guests in a good mood. This one comes out in summer.",
+   "furniture": [
+    [
+     "summer_picnic",
+     1,
+     1
+    ]
+   ]
+  },
+  "summer_umbrella": {
+   "name": "Beach Umbrella",
+   "cost": 110,
+   "size": [
+    1,
+    1
+   ],
+   "open": true,
+   "summer": true,
+   "decor": 1.8,
+   "hint": "Decorations put guests in a good mood. This one comes out in summer.",
+   "furniture": [
+    [
+     "summer_parasol",
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ },
+ "goals": [
+  {
+   "id": "slide",
+   "text": "Build an Alpine Slide",
+   "prize": 1200,
+   "count": "slides",
+   "need": 1
+  },
+  {
+   "id": "ride",
+   "text": "Ride the Alpine Slide yourself",
+   "prize": 1000,
+   "count": "tally",
+   "need": 1,
+   "of": "my_slide"
+  },
+  {
+   "id": "hike",
+   "text": "Get 25 guests to hike to a lookout",
+   "prize": 1200,
+   "count": "tally",
+   "need": 25,
+   "of": "hike"
+  },
+  {
+   "id": "splash",
+   "text": "Build the Water Slides",
+   "prize": 1500,
+   "count": "buildings",
+   "need": 1,
+   "of": "summer_splash"
+  },
+  {
+   "id": "lake",
+   "text": "Build a Lake",
+   "prize": 1000,
+   "count": "buildings",
+   "need": 1,
+   "of": "summer_lake"
+  },
+  {
+   "id": "icecream",
+   "text": "Sell 40 ice creams",
+   "prize": 1000,
+   "count": "tally",
+   "need": 40,
+   "of": "summer_icecream"
+  },
+  {
+   "id": "rides",
+   "text": "Have 100 guests ride the Alpine Slide",
+   "prize": 3000,
+   "count": "tally",
+   "need": 100,
+   "of": "slide"
+  }
+ ]
+}

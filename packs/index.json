@@ -16,6 +16,23 @@
 			"version": 1
 		},
 		{
+			"about": "Press a button to melt the snow! Ride bikes down your runs, and build an Alpine Slide, water slides, a lake, hiking trails and ice cream stands.",
+			"format": 1,
+			"id": "summer",
+			"needs": [
+				"buildings",
+				"turn",
+				"summer",
+				"slide",
+				"hike",
+				"water"
+			],
+			"sha256": "984a3272d52f5f23e851bc901f731f26100859095ff4260f58ccab4e91bd8645",
+			"size": 31066,
+			"title": "Summer Pack",
+			"version": 1
+		},
+		{
 			"about": "Make your resort Swiss! Trains, tunnels, a cow parade, alphorns, rescue dogs, fondue, chocolate, and the Matterhorn.",
 			"format": 1,
 			"id": "swiss",
